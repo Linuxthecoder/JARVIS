@@ -22,8 +22,8 @@ A highly advanced AI assistant with a real-time particle globe UI, speech intera
 
 ### 2. Clone the Repository
 ```bash
-git clone <your-repository-url>
-cd TARS
+git clone https://github.com/Linuxthecoder/JARVIS.git
+cd JARVIS
 ```
 
 ### 3. Install Dependencies
